@@ -1,0 +1,50 @@
+
+@media(max-width:1400px){
+  .deep-dropdown ~ ul {
+    left: -86%;
+}
+}
+
+@media (max-width: 992px) {
+  .offcanvas.offcanvas-end{
+    border-left: 0px;
+  }
+  .offcanvas {
+    background-color: transparent;
+    width: 100% !important ;
+    position: fixed;
+    margin: 0 auto;
+    padding:10px 20px ;
+  }
+  .offcanvas-body {
+    background-color: #fff;
+    color: black;
+  }
+
+  .nav-link{
+    color: #464646;
+  }
+  .nav-link:hover,
+  .navbar-nav .nav-link.active{
+    color: #0078ff;
+  }
+.dropdown-item,
+.deep-dropdown{
+    color: #464646;
+}
+.deep-dropdown ~ ul{
+  box-shadow: 0px 0px 30px rgba(127, 137, 161, 0.25);
+}
+}
+@media (max-width: 765px){
+
+  h1{
+    font-size: 48px;
+  }
+  h1::after{
+  font-size: 24px;
+}
+
+}
+
+
